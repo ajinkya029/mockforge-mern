@@ -164,7 +164,7 @@ Screenshots are listed in the order you'd meet the pages: onboarding, then the w
 ### 1. Install
 
 ```bash
-git clone <your-repo-url> mockforge
+git clone https://github.com/ajinkya029/mockforge-mern.git
 cd mockforge-mern
 npm run install:all
 ```
